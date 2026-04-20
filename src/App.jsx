@@ -5,7 +5,7 @@ import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import logoImg from './Images/Icon (1).png'; 
 import Wishlist from './pages/Wishlist';
 import Order from './pages/Order';
-import SummerOffer from './Pages/SummerOffer';
+import SummerOffer from './pages/SummerOffer';
 import AboutUs from './pages/AboutUs';
 
 // Image imports
