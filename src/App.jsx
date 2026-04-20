@@ -3,8 +3,8 @@ import './App.css';
 import { Search, Menu, Heart } from 'lucide-react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import logoImg from './Images/Icon (1).png'; 
-import Wishlist from './Pages/Wishlist';
-import Order from './Pages/Order';
+import Wishlist from './pages/Wishlist';
+import Order from './pages/Order';
 import SummerOffer from './Pages/SummerOffer';
 import AboutUs from './pages/AboutUs';
 
