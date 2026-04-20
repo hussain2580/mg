@@ -1,0 +1,549 @@
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+}
+
+/* Header - Green Bar */
+.header {
+  background-color: #74f29d; /* Bright Green from image */
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.logo-img{
+  border-radius: 100px;
+    width: 44px;
+    border: none;
+  }
+
+/* .logo-circle { */
+  /* background-color: white; */
+  /* width: 45px; */
+  /* height: 45px; */
+  /* border-radius: 50%; */
+  /* display: flex; */
+  /* align-items: center; */
+  /* justify-content: center; */
+  /* font-weight: bold; */
+  /* font-size: 14px; */
+  /* border: 2px solid #333; */
+/* } */
+/*  */
+.search-bar {
+  flex: 0.7;
+  display: flex;
+  align-items: center;
+  position: relative;
+  max-width: 600px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  color: #555;
+  cursor: pointer;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Collections Container */
+.container {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.collection-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 items per row on Desktop */
+  gap: 15px;
+  margin-bottom: 50px;
+}
+.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Mobile Responsive Grid */
+@media (max-width: 1024px) {
+  .product-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Product Card */
+/* .product-card { */
+  /* background: #fff; */
+  /* border: 1px solid #e0e0e0; */
+  /* box-shadow: 0 4px 6px rgba(0,0,0,0.05); */
+  /* transition: transform 0.2s; */
+/* } */
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-container {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background-color: #f9f9f9;
+  position: relative;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.wishlist-btn {
+  position: absolute;
+  top: 12px;    /* Image ke upar se fasla */
+  right: 12px;  /* Image ke right se fasla */
+  background: rgba(255, 255, 255, 0.3); /* Halka transparent white */
+  backdrop-filter: blur(8px);           /* Premium Blur effect */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%; /* Gol button */
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.wishlist-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* 3. Jab heart active/selected ho (Laal rang) */
+.wishlist-btn.active {
+  background: #ffffff;
+}
+
+.wishlist-btn.active svg {
+  filter: drop-shadow(0 0 5px rgba(55, 250, 1, 0.958));
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The Black Info Section */
+.product-info {
+  background-color: #000000;
+  padding: 10px 5px;
+  text-align: center;
+}
+
+.product-info p {
+  color: #fff;
+  font-size: 10px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Green Price Button */
+.price-tag {
+  background-color: #56ef90; /* Neon Green */
+  color: #000;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 900;
+  cursor: pointer;
+  width: 80%;
+}
+
+.price-tag:hover {
+  background-color: #fff;
+}
+
+/* About Section */
+.about-section {
+  background-color: #fcfcfc;
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: 50px auto;
+  border-top: 1px solid #eee;
+}
+
+.about-section p {
+  line-height: 1.8;
+  color: #444;
+  font-size: 15px;
+}
+
+/* Footer Social Icons */
+/* Footer Container */
+.footer {
+  /* background-color: #111; Dark background */
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #333;
+}
+
+/* Icons Row */
+.social-links {
+  display: flex;
+  gap: 25px; /* Icons ke darmiyan fasla */
+  align-items: center;
+}
+
+/* Individual Icon Styling */
+.social-icon {
+  width: 35px;  /* Icon ka size */
+  height: 35px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Animation smooth karne ke liye */
+  filter: grayscale(100%); /* Shuru mein icons black & white rahen ge (Optional) */
+  opacity: 0.7;
+}
+
+/* Hover Effect: Jab cursor icon par jaye */
+.social-icon:hover {
+  transform: translateY(-5px) scale(1.2); /* Thoda upar uthega aur bara hoga */
+  filter: grayscale(0%); /* Asli rang wapas aa jaye ga */
+  opacity: 1;
+filter: grayscale(0%) drop-shadow(0 5px 15px rgba(116, 242, 157, 0.4));}
+.product-grid {
+  display: flex; /* Grid ki jagah Flex use karein scroll ke liye */
+  overflow-x: auto; /* Horizontal scroll enable karein */
+  gap: 15px;
+  padding-bottom: 15px; /* Scrollbar ke liye thori jagah */
+  scrollbar-width: thin; /* Firefox ke liye chota scrollbar */
+  -webkit-overflow-scrolling: touch; /* Mobile par smooth scrolling ke liye */
+}
+
+/* Scrollbar ko khubsurat banayein (Chrome/Safari ke liye) */
+.product-grid::-webkit-scrollbar {
+  height: 6px;
+}
+
+.product-grid::-webkit-scrollbar-thumb {
+  background: #74f29d; /* Aapka theme green color */
+  border-radius: 10px;
+}
+
+/* Card ki width fix karein taake 5 cards screen par fit aayein */
+.product-card {
+  flex: 0 0 calc(20% - 12px); /* Desktop par exact 5 cards (100/5 = 20%) */
+  min-width: 200px; /* Mobile par card bohot chota na ho jaye */
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .product-card {
+    flex: 0 0 calc(50% - 10px); /* Mobile par 2 cards dikhenge */
+  }
+}
+/* --- Menu Popup & Overlay Styling --- */
+
+/* 1. Black Transparent Overlay */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Thoda dark background */
+  backdrop-filter: blur(3px); /* Blur effect piche wale content ke liye */
+  display: flex;
+  justify-content: flex-end; /* Menu ko right side par rakhega */
+  z-index: 9999; /* Sab se upar dikhne ke liye */
+}
+
+/* 2. White Side Drawer (Menu Box) */
+.menu-popup {
+  background-color: #ffffff;
+  width: 280px; /* Menu ki width */
+  height: 100%;
+  padding: 25px;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  animation: slideLeft 0.3s ease-out; /* Right se left aane wali animation */
+}
+.pay-option:hover {
+  background-color: #56ef90; /* Hover par thoda aur bright green */
+
+}
+
+/* Slide-in Animation */
+@keyframes slideLeft {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* 3. Close Button (×) */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 32px;
+  background: none;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.close-btn:hover {
+  color: #74f29d; /* Hover par aapka theme green color */
+}
+
+/* 4. Navigation Links inside Menu */
+.menu-popup nav {
+  margin-top: 60px;
+}
+
+.menu-popup ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-popup li {
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.menu-popup a {
+  text-decoration: none;
+  color: #222;
+  font-size: 18px;
+  font-weight: 600;
+  display: block;
+  padding: 12px 0;
+  transition: all 0.2s;
+}
+
+.menu-popup a:hover {
+  color: #74f29d;
+  padding-left: 10px; /* Hover par halka sa move hoga */
+}
+
+/* 5. Menu Footer (Optional: Social Icons in menu) */
+.menu-popup-footer {
+  margin-top: auto; /* Bilkul niche chala jayega */
+  padding-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+}
+/* Poori screen ko cover karne wala background */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8); /* Dark blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Isse popup hamesha upar rahega */
+  backdrop-filter: blur(5px);
+}
+
+/* White Box Jo Center mein hoga */
+.modal-container {
+  background: white;
+  width: 90%;
+  max-width: 650px;
+  border-radius: 20px;
+  padding: 25px;
+  position: relative;
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Flexbox for Image and Text */
+.modal-content {
+  display: flex;
+  gap: 20px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.modal-image img {
+  width: 220px; /* Screenshot ke mutabiq size */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.modal-details h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Payment Buttons Grid */
+.payment-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.pay-option {
+  background: #74f29d; /* Green Theme */
+  border: none;
+  padding: 15px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Red Cancel Button */
+.close-popup-btn {
+  width: 100%;
+  background: #ff4747;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 600px) {
+  .modal-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .payment-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.payment-form-area {
+  text-align: left;
+  margin-top: 10px;
+  width: 100%;
+  text-align: left;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.form-box h4 {
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 2px solid #74f29d;
+  display: inline-block;
+  width: 600px;
+  padding: 10px 0;
+}
+
+.bank-info {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  width: 100%;      /* Inputs ab poori width cover karenge */
+  box-sizing: border-box; /* Padding se width kharab nahi hogi */
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.confirm-btn {
+  width: 100%;
+  background: #39fc03; /* Aapka theme green */
+  color: #000;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.confirm-btn:hover {
+  background: #2edb02;
+}

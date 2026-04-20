@@ -1,0 +1,96 @@
+/* NewsUpdate.css */
+
+.news-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+.news-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 30px;
+  text-transform: capitalize;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.news-content {
+  font-size: 16px;
+  color: #444;
+}
+
+.location-date {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.highlight-box {
+  background-color: #f9f9f9;
+  border-left: 5px solid #66ff66; /* Header wala green theme */
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.highlight-box ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.news-image-section {
+  text-align: center;
+  margin: 35px 0;
+}
+
+/* Image styling matching your screenshot shadow */
+.news-image-section img, .placeholder-big-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.news-image-section img:hover {
+  transform: scale(1.02);
+}
+
+.news-content p {
+  margin-bottom: 15px;
+}
+
+.site-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.site-link:hover {
+  border-color: #007bff;
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+  .news-container {
+    padding: 15px;
+    margin: 20px 10px;
+  }
+  
+  .news-title {
+    font-size: 22px;
+  }
+}
